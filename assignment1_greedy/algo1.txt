@@ -1,0 +1,41 @@
+test this inputs after running java file in terminal (there will be a pop up ) 
+input1 :
+1
+
+50
+2500
+3000
+1000
+1000
+1500
+700
+800
+0
+
+input 2 :
+1
+
+20
+1000
+1000
+1000
+1000
+500
+0
+
+input 3 :
+1
+
+30
+1000
+1500
+4000
+500
+0
+
+
+hey run these 3 inputs and there outputs will be comes up.
+take screenshot of these 3 inputs and respective output( run --> paste input --> output comes up --> take screenshot) * 3 times , there willl be 3 screenshots there , each for 1 input 
+
+
+  
